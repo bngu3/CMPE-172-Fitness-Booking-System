@@ -17,3 +17,7 @@ Please arrive ten minutes before your session, wear suitable workout clothing, a
 
 ## FAQ
 To find a class, search the availability calendar by service and date. To view a reservation, open My Appointments. The AI assistant can explain these written policies, but the live booking system is the source of truth for session times, current availability, and account-specific appointment status.
+
+
+
+    

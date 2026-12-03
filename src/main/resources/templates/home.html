@@ -10,8 +10,9 @@
         a { background: #2457c5; color: white; text-decoration: none; }
         button { font: inherit; border: 0; cursor: pointer; background: #eee; }
     </style>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
 </head>
-<body>
+<body class="home-page">
 <h1>Fitness Studio Booking</h1>
 <p>Browse available sessions and manage your account.</p>
 <div th:if="${!signedIn}"><a th:href="@{/login}">Sign in</a></div>

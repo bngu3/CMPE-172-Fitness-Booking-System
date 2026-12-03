@@ -31,6 +31,7 @@ public class FitnessBookingTools {
         this.pendingActions = pendingActions;
     }
 
+    // calls slot service
     @Tool(description = "Search bookable fitness sessions between two dates (inclusive). Dates use YYYY-MM-DD. Leave dates blank to search today through the next seven days. Filter by a service name when requested.")
     public String checkAvailability(
             @ToolParam(description = "First date, YYYY-MM-DD, or blank") String fromDate,
